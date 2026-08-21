@@ -1,0 +1,32 @@
+# Python Artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Logs
+logs/*.log
+*.log
+
+# Environment & Secrets
+.env
+.env.local
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node & Build artifacts (Web Simulator)
+node_modules/
+dist/
+dist-ssr/
+*.local

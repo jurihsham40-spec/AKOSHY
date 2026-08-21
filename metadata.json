@@ -1,0 +1,6 @@
+{
+  "name": "Akooshi — عكوشي",
+  "description": "مساعد صوتي منزلي ذكي متكامل (عكوشي) للتحكم في مفاتيح وأجهزة البيت، وربط سماعات البلوتوث، والبحث في يوتيوب وتشغيل الأغاني بالصوت، مع تكامل Home Assistant ودعم Python لويندوز",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
